@@ -1,0 +1,10 @@
+name = "aot"
+version = "0.1.0"
+defaultTargets = ["aot"]
+
+[[lean_lib]]
+name = "Aot"
+
+[[lean_exe]]
+name = "aot"
+root = "Main"
